@@ -6,7 +6,8 @@ import vercel from '@astrojs/vercel';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
-  site: 'https://www.piotrszaran.com',
+  // Archived at v2.piotrszaran.com; the current site is www.piotrszaran.com.
+  site: 'https://v2.piotrszaran.com',
   output: 'static',
   adapter: vercel(),
   integrations: [
